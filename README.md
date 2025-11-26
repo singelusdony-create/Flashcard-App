@@ -7,7 +7,7 @@
 - respond to a user's tap to display the answer to the question
 
 ### App Walk-though
-<img src="YOUR_GIF_URL_HERE" width=200><br>
+<img src="https://github.com/singelusdony-create/Flashcard-App/blob/main/Flashcard-App.gif" width=200><br>
 
 ## Required
 - [x] Create New Project in Android Studio
